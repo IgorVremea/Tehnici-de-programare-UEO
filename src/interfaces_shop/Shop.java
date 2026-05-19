@@ -31,17 +31,9 @@ public class Shop {
         shop.addAngajat(new AngajatCasier("Adela :)", 229, 5));
         shop.addAngajat(new AngajatManager("Numele Prenumele", 11));
 
-        for(Angajat angajat : shop.getAngajats()){
-            System.out.println("\n" + angajat);
-            if(angajat instanceof Manager){
-                ((Manager) angajat).doManage();
-            }
-            if(angajat instanceof Casier){
-                ((Casier) angajat).primesteBani();
-                ((Casier) angajat).scaneazaProdus();
-                ((Casier) angajat).spunePret();
-            }
-        }
+        System.out.println(shop.getAngajats().get(0));
+        System.out.println(shop.getAngajats().get(1));
+        System.out.println(shop.getAngajats().get(2));
 
     }
 }
