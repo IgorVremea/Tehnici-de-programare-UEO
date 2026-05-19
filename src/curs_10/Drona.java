@@ -1,17 +1,16 @@
 package curs_10;
 
-public class Drona extends Vehicul implements eVehicul, Zburator, TransportMarfa {
+public class Drona extends Vehicul implements EVehicul, Zburator, TransportMarfa {
 
     private int capacitate_baterie;
     private int capacitate_maxima_marfa;
     private boolean in_aer = false;
 
 
-    public Drona(int id, String producator, int viteza, int capacitate_baterie, int capacitate_maxima_marfa, boolean in_aer){
+    public Drona(int id, String producator, int viteza, int capacitate_baterie, int capacitate_maxima_marfa){
         super(id, producator, viteza);
         this.capacitate_baterie = capacitate_baterie;
         this.capacitate_maxima_marfa = capacitate_maxima_marfa;
-        this.in_aer = in_aer;
     }
 
     public void incarcare_baterie(int nrKWh){
@@ -42,4 +41,15 @@ public class Drona extends Vehicul implements eVehicul, Zburator, TransportMarfa
         return false;
     }
 
+    @Override
+    public String toString() {
+        return "Drona{" +
+                "id=" + this.getId() +
+                ", producator='" + this.getProducator() + '\'' +
+                ", viteza_max=" + this.getViteza_max() +
+                ", capacitate_baterie=" + capacitate_baterie +
+                ", capacitate_maxima_marfa=" + capacitate_maxima_marfa +
+                ", in_aer=" + in_aer +
+                '}';
+    }
 }

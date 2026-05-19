@@ -35,4 +35,8 @@ public abstract class Vehicul {
     public String toString(){
         return "";
     }
+    public boolean equals(Vehicul v){
+        return this.getId() == v.getId();
+    }
+
 }

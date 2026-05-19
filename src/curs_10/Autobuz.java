@@ -13,4 +13,13 @@ public class Autobuz extends Vehicul implements TransportPersoane {
         return this.numar_maxim_pasageri;
     }
 
+    @Override
+    public String toString() {
+        return "Autobuz{" +
+                "id=" + this.getId() +
+                ", producator='" + this.getProducator() + '\'' +
+                ", viteza_max=" + this.getViteza_max() +
+                ", numar_maxim_pasageri=" + numar_maxim_pasageri +
+                '}';
+    }
 }

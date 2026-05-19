@@ -1,6 +1,6 @@
 package curs_10;
 
-public interface eVehicul {
+public interface EVehicul {
 
     void incarcare_baterie(int nrKWh);
     int nivel_baterie();
